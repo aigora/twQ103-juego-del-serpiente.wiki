@@ -34,15 +34,16 @@ La función principal (main) incluye un bucle do-while que da lugar a un menú c
 
 
 La función "intro_campo" permite la creación del campo de juego, mientras que la función "intro_datos" permite, como su nombre indica, la introducción de los datos en la matriz de campo.
-La creación de la función "draw" es necesaria para la posterior ejecución de la función "loop". Esta función "loop" se encargará del movimiento de la serpiente mediante un bucle (como su propio nombre indica) que durará hasta la "muerte" de la serpiente.
-
 
 
 [[https://github.com/aigora/twQ103-juego-del-serpiente/blob/master/campo.PNG]]
 
 
-
+La creación de la función "draw" es necesaria para la posterior ejecución de la función "loop". Esta úlima función se encarga del movimiento de la serpiente mediante un bucle (como su propio nombre indica en inglés) que durará hasta a "muerte" de la serpiente.
 La función "input" está incluida a su vez en la función "loop", y permite durante la ejecución de la misma comprobar si la serpiente ha muerto y si se ha comido la fruta.
+
+
+
 Por último encontramos las 2 funciones finales, "update" y "Intro_datos2". La función "update" permite borrar los datos actuales de la matriz y reemplazarlos por unos nuevos, determinados por "Intro_datos2", que logra que el cuerpo de la serpiente siga a la cabeza copiando la posición de cada elemento anterior.
 
 Una vez terminada la partida, el usuario tendrá la opción de cerrar el programa mediante la tecla indicada por pantalla.
