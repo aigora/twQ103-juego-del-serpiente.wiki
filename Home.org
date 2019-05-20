@@ -8,3 +8,8 @@ Comenzamos una estructura en la que incluimos dos variables, x e y, las cuales r
 Creamos otra estructura que defina esta vez las coordenadas de la fruta, pero ésta no incluye modificadores ya que la fruta permanece inmóvil mientras la serpiente es la que se mueve.
 Por último creamos una estructura que incluye el nombre del jugador y su puntuación.
 Iniciamos todos los elementos, dibujamos el campo e introducimos los datos en la matriz del campo.
+
+La función principal (main) incluye un bucle do-while que da lugar a un menú con 4 opciones. Dicho menú será a su vez realizado mediante un bucle switch, que dará paso a las 4 opciones mencionadas con anterioridad:
+1-Permite comprobar la puntuación de la partida y la imprime por pantalla.
+2-Permite comprobar la puntuación máxima obtenida. Para ello el programa compara las puntuaciones registradas por los jugadores e imprime en pantalla la de mayor valor.
+3-Permite comenzar una nueva partida. El programa ejecuta la función "inicio", que da lugar a la serpiente, le asigan un tamaño y coloca la fruta en una coordenada aleatoria del mapa.
