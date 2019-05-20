@@ -9,7 +9,11 @@ Creamos otra estructura que defina esta vez las coordenadas de la fruta, pero é
 Por último creamos una estructura que incluye el nombre del jugador y su puntuación.
 Iniciamos todos los elementos, dibujamos el campo e introducimos los datos en la matriz del campo.
 
-La función principal (main) incluye un bucle do-while que da lugar a un menú con 4 opciones. Dicho menú será a su vez realizado mediante un bucle switch, que dará paso a las 4 opciones mencionadas con anterioridad:
+La función principal (main) incluye un bucle do-while que da lugar a un menú con 4 opciones. Dicho menú será a su vez realizado mediante un bucle switch, que dará paso a las 3 opciones mencionadas con anterioridad:
 1-Permite comprobar la puntuación de la partida y la imprime por pantalla.
 2-Permite comprobar la puntuación máxima obtenida. Para ello el programa compara las puntuaciones registradas por los jugadores e imprime en pantalla la de mayor valor.
-3-Permite comenzar una nueva partida. El programa ejecuta la función "inicio", que da lugar a la serpiente, le asigan un tamaño y coloca la fruta en una coordenada aleatoria del mapa.
+3-Permite comenzar una nueva partida. El programa ejecuta la función "inicio", que da lugar a la serpiente, le asigna un tamaño y coloca la fruta en una coordenada aleatoria del mapa. La función "inicio" contiene a su vez las funciones "intro_campo" y "intro_datos".
+La función "intro_campo" permite la creación del campo de juego, mientras que la función "intro_datos" permite, como su nombre indica, permite la introducción de los datos en la matriz de campo.
+La creación de la función "draw" es necesaria para la posterior ejecución de la función "loop". Esta función "loop" se encargará del movimiento de la serpiente mediante un bucle (como su propio nombre indica) que durará hasta la "muerte" de la serpiente.
+La función "input" está incluida a su vez en la función "loop", y permite durante la ejecución de la misma comprobar si la serpiente ha muerto y si se ha comido la fruta.
+Por último encontramos las 2 funciones finales, "update" y "Intro_datos2". La función "update permite" borrar los datos actuales de la matriz y reemplazarlos por unos nuevos, determinados por "Intro_datos2", que logra que el cuerpo de la serpiente siga a la cabeza copiando la posición de cada elemento anterior.
