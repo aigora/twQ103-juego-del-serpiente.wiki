@@ -11,7 +11,7 @@ Comenzamos una estructura en la que incluimos dos variables, x e y, las cuales r
 
 Creamos otra estructura que defina esta vez las coordenadas de la fruta, pero ésta no incluye modificadores ya que la fruta permanece inmóvil mientras la serpiente es la que se mueve.
 
-
+[[https://github.com/aigora/twQ103-juego-del-serpiente/blob/master/struct2.PNG]]
 
 Por último creamos una estructura que incluye el nombre del jugador y su puntuación.
 Iniciamos todos los elementos, dibujamos el campo e introducimos los datos en la matriz del campo.
