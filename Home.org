@@ -14,6 +14,9 @@ Creamos otra estructura que defina esta vez las coordenadas de la fruta, pero é
 [[https://github.com/aigora/twQ103-juego-del-serpiente/blob/master/struct2.PNG]]
 
 Por último creamos una estructura que incluye el nombre del jugador y su puntuación.
+
+[[https://github.com/aigora/twQ103-juego-del-serpiente/blob/master/struct3.PNG]]
+
 Iniciamos todos los elementos, dibujamos el campo e introducimos los datos en la matriz del campo.
 
 La función principal (main) incluye un bucle do-while que da lugar a un menú con 3 opciones. Dicho menú será a su vez realizado mediante un bucle switch, que dará paso a las 3 opciones mencionadas con anterioridad:
