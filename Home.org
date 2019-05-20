@@ -1,6 +1,13 @@
-                                                    JUEGO DE SERPIENTE
+                                                  
+  #+BEGIN_QUOTE
 
-DESARROLLO DEL CÓDIGO:
+
+*JUEGO DE SERPIENTE*
+
+
+#+END_QUOTE
+  
+*DESARROLLO DEL CÓDIGO:*
 
 En primer lugar usamos las siguientes librerías para el desarrollo del juego: stdio.h, la cual contiene definiciones de variables macro, declaraciones de las funciones, etc. Stdlib.h es el archivo de cabecera de la biblioteca estándar de propósito general del lenguaje de programación C; Time.h contiene funciones para manipular la fecha y la hora del sistema, y por último la librería string.h se emplea para el manejo de funciones con cadenas de caracteres.
  
