@@ -30,7 +30,7 @@ La función principal (main) incluye un bucle do-while que da lugar a un menú c
 
 4-Permite salir del programa si se desea.
 
-
+[[https://github.com/aigora/twQ103-juego-del-serpiente/blob/master/ejecucion1.PNG]]
 
 
 La función "intro_campo" permite la creación del campo de juego, mientras que la función "intro_datos" permite, como su nombre indica, la introducción de los datos en la matriz de campo.
