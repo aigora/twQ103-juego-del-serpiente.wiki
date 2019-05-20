@@ -6,7 +6,13 @@ En primer lugar implementamos las siguientes librerías para el desarrollo del j
  
 A continuación definimos constantes a las que asignamos un valor, por una parte las dimensiones del campo y por otro el tamaño de la serpiente.
 Comenzamos una estructura en la que incluimos dos variables, x e y, las cuales representan  las coordenadas del eje del plano donde se va a mover la serpiente. Incluimos otras dos variables, ModX y ModY, que son modificadores de esta estructura, a la cual llamamos snk (snake).
+
+[[https://github.com/aigora/twQ103-juego-del-serpiente/blob/master/struct1.PNG]]
+
 Creamos otra estructura que defina esta vez las coordenadas de la fruta, pero ésta no incluye modificadores ya que la fruta permanece inmóvil mientras la serpiente es la que se mueve.
+
+
+
 Por último creamos una estructura que incluye el nombre del jugador y su puntuación.
 Iniciamos todos los elementos, dibujamos el campo e introducimos los datos en la matriz del campo.
 
